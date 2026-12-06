@@ -31,3 +31,6 @@ firebase-debug.log
 *.njsproj
 *.sln
 *.sw?
+
+# Cursor (may contain secrets, e.g. MCP access tokens)
+.cursor/
